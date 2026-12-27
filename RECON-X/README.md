@@ -69,6 +69,6 @@ See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for the exact file-to-report mappin
 
 ## Project scope and provenance
 
-This repository documents the software simulation stage of a graduation project at Palestine Polytechnic University. The baseline source is the original project script. Claude assisted with the original simulation code. ChatGPT assisted with the separate AI pilot, comparisons, result checks, figures and packaging. The launcher and repository guides were added for distribution. They were not used to generate the recorded numerical results.
+This repository documents the software simulation stage of a graduation project at Palestine Polytechnic University. The baseline source is the original project script. Claude assisted with the original simulation code. 
 
 The study uses an idealized circular phantom, point electrodes and a single simulated fault at a time. Both measurement patterns use a stationary scene. The data do not validate clinical use, electrical safety, physical switching, real-time acquisition or performance on a hardware prototype.
