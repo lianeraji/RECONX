@@ -1,0 +1,8 @@
+lambda 0.1 adj n 208 skip n 208 kept {np.int64(156)} extra {np.int64(156)}
+clean [0.519 0.86 ] [0.002 0.001]
+fault [1.018 0.645] [0.15  0.084]
+excl [0.572 0.813] [0.016 0.015]
+excl_alt [0.529 0.847] [0.005 0.002]
+skip_clean [0.767 0.582] [0.003 0.004]
+adj dyn range 7.8
+skip4 dyn range 13.2

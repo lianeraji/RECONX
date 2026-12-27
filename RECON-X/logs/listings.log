@@ -1,0 +1,12 @@
+474 480 2 480
+PASSED A.1, A.2, A.6
+{'seed': 20261225, 'split': [1920, 288, 480], 'versions': {'numpy': '2.3.5', 'scipy': '1.17.0', 'torch': '2.16.0+cpu', 'pyeit': '1.2.4'}}
+0.63 nodes/elements 758 1422
+0.98 nodes/elements 348 630
+1.44 scene 0
+3.6 scene 500
+5.69 scene 1000
+7.69 scene 1500
+9.74 scene 2000
+11.99 scene 2500
+PASSED A.3–A.5: all predicted electrode IDs and all displayed pixels match the saved test run.

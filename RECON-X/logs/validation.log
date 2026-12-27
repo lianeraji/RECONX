@@ -1,0 +1,62 @@
+Original clean mean NRE 0.518873, population SD 0.001790, mean r 0.860129
+Original fault mean NRE 1.018390, population SD 0.150158, mean r 0.644530
+Original excl mean NRE 0.571852, population SD 0.015960, mean r 0.812870
+Original excl_alt mean NRE 0.529400, population SD 0.005430, mean r 0.846533
+Original skip_clean mean NRE 0.766781, population SD 0.002709, mean r 0.582187
+rule correct / missed / wrong / false: 465 15 0 2 | by type: [160, 145, 160]
+network correct / missed / wrong / false: 474 5 1 0 | by type: [160, 154, 160]
+combined correct / missed / wrong / false: 474 5 1 2 | by type: [160, 154, 160]
+fixed_nre mean 1.070978, sample SD 0.888710
+rule_gn mean 0.567369, sample SD 0.053109
+selected_gn mean 0.565060, sample SD 0.045487
+selected_ai mean 0.303163, sample SD 0.046311
+display_nre mean 0.313391, sample SD 0.078184
+Challenge: higher AI error 172 of 480 | passed among those 127
+Incorrect IDs or misses also flagged by voltage check: 6 of 6
+healthy_gn mean NRE 0.558, SD 0.039, r 0.825, L-R 2.55
+healthy_ai mean NRE 0.292, SD 0.033, r 0.948, L-R 1.50
+fault_gn mean NRE 1.584, SD 1.026, r 0.493, L-R 5.86
+fault_ai mean NRE 0.981, SD 0.474, r 0.534, L-R 6.27
+fault_direct mean NRE 0.445, SD 0.083, r 0.874, L-R 3.19
+known_excl mean NRE 0.613, SD 0.034, r 0.776, L-R 4.76
+known_excl_ai mean NRE 0.473, SD 0.076, r 0.858, L-R 4.16
+known_both mean NRE 0.569, SD 0.039, r 0.813, L-R 2.34
+known_both_ai mean NRE 0.310, SD 0.041, r 0.940, L-R 1.53
+found_gn mean NRE 0.572, SD 0.050, r 0.812, L-R 2.40
+found_ai mean NRE 0.314, SD 0.054, r 0.938, L-R 1.56
+found_shown mean NRE 0.328, SD 0.094, r 0.930, L-R 1.62
+all_direct mean NRE 0.377, SD 0.093, r 0.908, L-R 2.41
+all_fixed mean NRE 1.071, SD 0.889, r 0.659, L-R 4.21
+all_selected mean NRE 0.565, SD 0.045, r 0.819, L-R 2.47
+all_ai mean NRE 0.303, SD 0.046, r 0.943, L-R 1.53
+all_shown mean NRE 0.313, SD 0.078, r 0.937, L-R 1.56
+PASS: 480 healthy/faulty pairs, 480 additional challenge frames.
+Checks stored results only. Use analyze.py to verify images.
+PASS: original/selected/AI/display maps, fallback, challenge and CPU timing
+healthy_gn 0.55802 0.03857 0.82533 2.54966
+healthy_ai 0.29249 0.03339 0.94752 1.50121
+fault_gn 1.58394 1.02587 0.4928 5.86109
+fault_ai 0.9806 0.47443 0.53401 6.27404
+fault_direct 0.44512 0.08286 0.8739 3.18803
+known_excl 0.61291 0.03374 0.77603 4.75738
+known_excl_ai 0.47283 0.07646 0.85766 4.16254
+known_both 0.56917 0.03923 0.81334 2.33859
+known_both_ai 0.31024 0.04141 0.94039 1.53255
+found_gn 0.57201 0.05045 0.81179 2.40088
+found_ai 0.3136 0.05431 0.93833 1.56448
+found_shown 0.32845 0.09395 0.92956 1.62453
+all_direct 0.37682 0.09258 0.90817 2.40705
+all_fixed 1.07098 0.88871 0.65906 4.20538
+all_selected 0.56506 0.04549 0.81853 2.47327
+all_ai 0.30316 0.04631 0.94288 1.53325
+all_shown 0.31339 0.07818 0.93676 1.55657
+fault_gn minus found_gn [1.0119274908055862, 0.917480879953752, 1.1053409884062904]
+healthy_gn minus healthy_ai [0.2655291061848402, 0.26091767866086835, 0.27011291357921435]
+fault_direct minus found_shown [0.11667170226573945, 0.10612462779972702, 0.12667582207514594]
+known_excl minus known_both [0.04373749407629172, 0.04222621739997218, 0.04524026624547938]
+known_excl_ai minus known_both_ai [0.1625812478363514, 0.15574224091134967, 0.16943793921498582]
+all_fixed minus all_shown [0.7575874717906117, 0.7123286951337164, 0.8027276233226681]
+all_direct minus all_shown [0.06342513263225555, 0.05742923409522822, 0.06919650043516108]
+all_ai minus all_shown [-0.010228182282298803, -0.014045830921580394, -0.006870657346832256]
+healthy SNR 40 50 n 242 false positives 2
+healthy SNR 50 60 n 238 false positives 0

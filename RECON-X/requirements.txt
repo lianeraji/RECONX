@@ -1,0 +1,9 @@
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+pandas==2.2.3
+shapely==2.2.0
+trimesh==5.2.6
+pyeit==1.2.4
+# The recorded run used the CPU build of this version.
+torch==2.16.0
